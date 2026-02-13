@@ -1,0 +1,13 @@
+- [x] Update routes/web.php to wrap blog resource in auth middleware
+- [ ] Fix navigation.blade.php blog link href
+- [x] Implement BlogController index method
+- [x] Implement BlogController create method
+- [x] Implement BlogController store method with validation and image upload
+- [x] Implement BlogController show method with authorization
+- [x] Implement BlogController edit method with authorization
+- [x] Implement BlogController update method with validation and image handling
+- [x] Implement BlogController destroy method with authorization
+- [ ] Update blog/index.blade.php to be dynamic with pagination
+- [ ] Update blog/create.blade.php to have proper form
+- [ ] Update blog/edit.blade.php to have proper form with prefilled data
+- [ ] Update blog/show.blade.php to display blog details
